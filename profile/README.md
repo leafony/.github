@@ -67,16 +67,7 @@ Leafonyは [**株式会社mitdir（ミットディア）**](https://mitdir.jp) �
 
 <div align="center">
 
-**Build IoT, leaf by leaf. 🍃**
-
-</div>
-
----
----
-
-<div align="center">
-
-# 🍃 Leafony — Stackable IoT
+# 🍃 Leafony
 
 **A palm-sized, ultra-compact & low-power IoT platform**
 
@@ -129,10 +120,3 @@ Leafony is supported by the [**Trillion-Node Study Group**](https://trillion-nod
 
 Leafony is developed and distributed by [**mitdir Inc.**](https://mitdir.jp)
 
----
-
-<div align="center">
-
-**Build IoT, leaf by leaf. 🍃**
-
-</div>
