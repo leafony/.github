@@ -61,7 +61,7 @@ Leafonyは [**トリリオンノード研究会**](https://trillion-node.org/) �
 
 ## 🏢 運営
 
-Leafonyは [**株式会社mitdir（ミットディア）**](https://mitdir.jp) によって開発・販売されています。
+Leafonyは [**ミットディア株式会社**](https://mitdir.jp) によって開発・販売されています。
 
 ---
 
