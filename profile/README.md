@@ -30,7 +30,8 @@ Leafony（リーフォニー）は、**葉っぱを重ねるようにモジュ�
 
 | 製品 | 概要 |
 | --- | --- |
-| **Basic Kit 2** | センサー・BLE通信・電源を含む入門キット |
+| [**Basic Kit 2**](https://docs.leafony.com/products/basic2/) | センサー・BLE通信・電源を含む入門キット |
+| [**Cellular LPWA Cat-M1 Kit**](https://docs.leafony.com/products/cellular-lpwa-cat-m1/) | STM32マイコン・環境センサー・Cat-M1通信リーフと1NCE SIMを含むセルラー通信キット |
 | **Connector / Nut Plate / Cover** | リーフ接続・固定・保護用パーツ |
 | **個別リーフ** | プロセッサ（AVR / ESP32 / STM32）、通信（BLE / LoRa / LTE-M / Wi-Fi）、IO、電源、拡張など多数 |
 
@@ -44,13 +45,13 @@ Leafonyは主要な組み込み開発環境に対応しています。
 - **PlatformIO** — VS Codeベースのモダンな開発環境
 - **STM32CubeIDE** — STM32リーフ向けの本格的な開発・デバッグ環境
 
-詳細は[ドキュメントサイト](https://docs.leafony.com/docs/environment/)を参照してください。
+詳細は[ドキュメントサイト](https://docs.leafony.com/environment/)を参照してください。
 
 ## 📚 リソース
 
 - 📖 [**公式ドキュメント**](https://docs.leafony.com/docs/) — 仕様・チュートリアル・サンプルコード
-- 🧪 [**サンプルアプリ集**](https://docs.leafony.com/docs/examples/) — Beginner / Advanced 別の応用例
-- 🔧 [**自作リーフ開発ガイド**](https://docs.leafony.com/docs/pcb/) — KiCad / CR-8000 対応のPCB開発資料
+- 🧪 [**サンプルアプリ集**](https://docs.leafony.com/examples/) — Beginner / Advanced 別の応用例
+- 🔧 [**自作リーフ開発ガイド**](https://docs.leafony.com/pcb/) — KiCad / CR-8000 対応のPCB開発資料
 - 💬 [**Trillion-Node Forum**](https://trillion-node.org/forum/) — コミュニティでの質問・議論
 - 🔍 [**Stack Overflow**](https://ja.stackoverflow.com/search?q=leafony) — 技術Q&A（タグに `leafony` を）
 - 📝 [**技術ブログ**](https://mitdir.jp/column?tag=技術ブログ) — 活用事例・開発ヒント
@@ -88,7 +89,8 @@ Leafony is an IoT development platform built around coin-sized boards called **"
 
 | Product | Description |
 | --- | --- |
-| **Basic Kit 2** | Starter kit including sensor, BLE communication, and power leaves |
+| [**Basic Kit 2**](https://docs.leafony.com/en/products/basic2/) | Starter kit including sensor, BLE communication, and power leaves |
+| [**Cellular LPWA Cat-M1 Kit**](https://docs.leafony.com/en/products/cellular-lpwa-cat-m1/) | Cellular kit with STM32 MCU, environmental sensor, and Cat-M1 leaves plus a 1NCE SIM |
 | **Connector / Nut Plate / Cover** | Parts for connecting, securing, and protecting leaves |
 | **Individual Leaves** | Processors (AVR / ESP32 / STM32), communication (BLE / LoRa / LTE-M / Wi-Fi), IO, power, extension, and more |
 
@@ -102,13 +104,13 @@ Leafony supports all major embedded development environments:
 - **PlatformIO** — A modern, VS Code-based development environment
 - **STM32CubeIDE** — Full-featured development and debugging for STM32 leaves
 
-See the [documentation](https://docs.leafony.com/en/docs/) for setup details.
+See the [development environment guide](https://docs.leafony.com/en/environment/) for setup details.
 
 ## 📚 Resources
 
 - 📖 [**Official Documentation**](https://docs.leafony.com/en/docs/) — Specs, tutorials, and sample code
-- 🧪 [**Sample Applications**](https://docs.leafony.com/en/docs/examples/) — Beginner and Advanced examples
-- 🔧 [**Custom Leaf Development Guide**](https://docs.leafony.com/en/docs/pcb/) — PCB design guide for KiCad / CR-8000
+- 🧪 [**Sample Applications**](https://docs.leafony.com/en/examples/) — Beginner and Advanced examples
+- 🔧 [**Custom Leaf Development Guide**](https://docs.leafony.com/en/pcb/) — PCB design guide for KiCad / CR-8000
 - 💬 [**Trillion-Node Forum**](https://trillion-node.org/forum/) — Community Q&A and discussion
 - 🔍 [**Stack Overflow**](https://stackoverflow.com/search?q=leafony) — Technical Q&A (use the `leafony` tag)
 
